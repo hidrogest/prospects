@@ -28,14 +28,14 @@
     <header class="bg-blue-800 text-white p-6 shadow-md sticky top-0 z-50">
         <div class="container mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
             <div>
-                <h1 class="text-2xl font-bold"><i class="fas fa-water mr-2"></i>Prospects Hidrogest (150 Contatos)</h1>
-                <p class="text-sm mt-1 text-blue-200">Alvos para Inbound: Indústrias, Saneamento, Usinas e Construtoras (Foco Nordeste e Brasil)</p>
+                <h1 class="text-2xl font-bold"><i class="fas fa-water mr-2"></i>Prospects Hidrogest (270 Contatos)</h1>
+                <p class="text-sm mt-1 text-blue-200">Alvos para Inbound: Indústrias, Saneamento, Usinas e Construtoras (Foco Nordeste, Minas e Brasil)</p>
             </div>
             <div class="text-right flex items-center gap-4">
                 <button onclick="exportToCSV()" class="bg-blue-500 hover:bg-blue-400 text-white px-4 py-2 rounded shadow transition-colors text-sm font-semibold">
                     <i class="fas fa-download mr-1"></i> Exportar CSV
                 </button>
-                <span class="bg-blue-600 px-4 py-2 rounded text-sm font-bold shadow-inner" id="counterBadge">Exibindo: 150/150</span>
+                <span class="bg-blue-600 px-4 py-2 rounded text-sm font-bold shadow-inner" id="counterBadge">Exibindo: 270/270</span>
             </div>
         </div>
     </header>
@@ -80,8 +80,8 @@
     <!-- Footer -->
     <footer class="bg-gray-800 text-white text-center py-6 mt-8">
         <div class="container mx-auto px-4">
-            <p class="text-sm font-semibold">Sistema de Inbound Hidrogest &copy; 2024</p>
-            <p class="text-xs text-gray-400 mt-2">Os 150 contatos foram gerados com base nos maiores players de cada setor que demandam serviços hidrológicos e ambientais.</p>
+            <p class="text-sm font-semibold">Sistema de Inbound Hidrogest &copy; 2026</p>
+            <p class="text-xs text-gray-400 mt-2">Os 270 contatos foram gerados com base nos maiores players de cada setor que demandam serviços hidrológicos e ambientais.</p>
         </div>
     </footer>
 
@@ -250,7 +250,139 @@
             { n: "Neoenergia", s: "Infraestrutura", loc: "PE, BA, RN", r: "NE", d: "Linhas de transmissão atravessam rios, exigindo outorgas de travessia." },
             { n: "Omega Energia", s: "Infraestrutura", loc: "PI, MA, CE", r: "NE", d: "Complexos Eólicos Delta." },
             { n: "Casa dos Ventos", s: "Infraestrutura", loc: "RN, CE, PE, BA", r: "NE", d: "Maior desenvolvedora eólica." },
-            { n: "Eneva", s: "Infraestrutura", loc: "Bacia do Parnaíba, MA", r: "NE", d: "Termoelétricas. Usa o gás e precisa de MUITA água para o ciclo de resfriamento." }
+            { n: "Eneva", s: "Infraestrutura", loc: "Bacia do Parnaíba, MA", r: "NE", d: "Termoelétricas. Usa o gás e precisa de MUITA água para o ciclo de resfriamento." },
+
+            // FOCO MINAS GERAIS E BH (20)
+            { n: "Samarco", s: "Mineração", loc: "Mariana, MG", r: "SE", d: "Forte necessidade de gestão de rejeitos, monitoramento de águas subterrâneas e superficiais." },
+            { n: "CSN Mineração", s: "Mineração", loc: "Congonhas, MG", r: "SE", d: "Uma das maiores exportadoras de minério de ferro. Gestão hídrica de barragens e cavas." },
+            { n: "AngloGold Ashanti", s: "Mineração", loc: "Nova Lima, MG", r: "SE", d: "Mineração de ouro profunda. Envolve rebaixamento de lençol freático complexo." },
+            { n: "Usiminas Mineração (MUSA)", s: "Mineração", loc: "Itatiaiuçu, MG", r: "SE", d: "Extração de minério na Serra Azul. Monitoramento hidrogeológico constante." },
+            { n: "CBMM", s: "Mineração", loc: "Araxá, MG", r: "SE", d: "Líder global em Nióbio. Processos de beneficiamento exigem rígido controle ambiental e hídrico." },
+            { n: "Vallourec", s: "Mineração", loc: "Belo Horizonte, MG", r: "SE", d: "Operações florestais, siderúrgicas e de mineração na RMBH (Mina Pau Branco)." },
+            { n: "RHI Magnesita", s: "Mineração", loc: "Contagem, MG", r: "SE", d: "Líder em refratários, com mineração no interior e plantas industriais na RMBH." },
+            { n: "Gerdau Siderurgia", s: "Mineração", loc: "Ouro Branco, MG", r: "SE", d: "Maior usina da Gerdau no mundo. Altíssimo consumo de água para resfriamento de fornos." },
+            { n: "ArcelorMittal Brasil", s: "Mineração", loc: "Belo Horizonte, MG", r: "SE", d: "Sede administrativa da gigante do aço. Depende de outorgas robustas para as usinas." },
+            { n: "Aperam South America", s: "Mineração", loc: "Timóteo, MG", r: "SE", d: "Aço inox. Opera no Vale do Aço e necessita de intensa gestão de recursos hídricos." },
+            { n: "Copanor", s: "Saneamento", loc: "Belo Horizonte, MG", r: "SE", d: "Subsidiária da Copasa focada nas regiões Norte e Nordeste de Minas (semiárido mineiro)." },
+            { n: "Itambé", s: "Alimentos", loc: "Belo Horizonte, MG", r: "SE", d: "Gigante de laticínios. O setor consome e polui muita água (necessita de ETEs eficientes)." },
+            { n: "Vilma Alimentos", s: "Alimentos", loc: "Contagem, MG", r: "SE", d: "Tradicional indústria alimentícia da RMBH. Necessita de água com padrões potáveis para produção." },
+            { n: "Pif Paf Alimentos", s: "Alimentos", loc: "Belo Horizonte, MG", r: "SE", d: "Processamento de aves e suínos. Frigoríficos demandam estudos complexos de efluentes." },
+            { n: "Patrimar Engenharia", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Alto padrão. Precisam de outorgas para poços tubulares em condomínios de luxo." },
+            { n: "Andrade Gutierrez", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Sede de obras pesadas. Drenagem de grandes canteiros e estudos de bacias hidrográficas." },
+            { n: "Construtora Barbosa Mello", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Especialista em obras de mineração e infraestrutura. Forte sinergia com hidrologia." },
+            { n: "Precon Engenharia", s: "Infraestrutura", loc: "Pedro Leopoldo, MG", r: "SE", d: "Atuação em regiões cársticas (calcário) e RMBH, exige hidrogeologia fina e sensível." },
+            { n: "Localiza (Frota e Lavagem)", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Sede nacional. O setor de desmobilização e lavagem das frotas requer reuso e ETEs." },
+            { n: "Sada Transportes", s: "Infraestrutura", loc: "Betim, MG", r: "SE", d: "Grupo logístico e industrial com forte presença na RMBH, exigindo licenciamentos hídricos." },
+
+            // MEGA EXPANSÃO MINAS GERAIS E RMBH (100 NOVOS CONTATOS)
+            
+            // Mineração, Siderurgia e Materiais (BH e Quadrilátero Ferrífero)
+            { n: "Cedro Mineração", s: "Mineração", loc: "Nova Lima, MG", r: "SE", d: "Expansão no Quadrilátero. Exige monitoramento de bacias e águas subterrâneas." },
+            { n: "Jaguar Mining", s: "Mineração", loc: "Belo Horizonte, MG", r: "SE", d: "Mineração de ouro subterrânea, forte necessidade de rebaixamento de aquíferos." },
+            { n: "Bemisa", s: "Mineração", loc: "Belo Horizonte, MG", r: "SE", d: "Sede de projetos de exploração mineral. Planejamento hidrogeológico avançado." },
+            { n: "LGA Mineração", s: "Mineração", loc: "Belo Horizonte, MG", r: "SE", d: "Gestão ambiental e hidrológica para controle de particulados e pilhas." },
+            { n: "J. Mendes", s: "Mineração", loc: "Itaúna, MG", r: "SE", d: "Grande mineradora em MG. Barragens e cavas demandam consultoria contínua." },
+            { n: "Siderúrgica Alterosa", s: "Mineração", loc: "Pará de Minas, MG", r: "SE", d: "Siderurgia consome muita água no resfriamento do gusa." },
+            { n: "Plantar Siderurgia", s: "Mineração", loc: "Sete Lagoas, MG", r: "SE", d: "Sete Lagoas tem carste (calcário), aquíferos sensíveis para indústrias." },
+            { n: "Siderúrgica Barão de Mauá", s: "Mineração", loc: "Sete Lagoas, MG", r: "SE", d: "Necessita de outorgas ativas e estudos de efluentes no polo siderúrgico." },
+            { n: "Lhoist", s: "Mineração", loc: "Arcos, MG", r: "SE", d: "Maior produtora de cal e calcário. Região cárstica complexa." },
+            { n: "Sibelco", s: "Mineração", loc: "Belo Horizonte, MG", r: "SE", d: "Minerais industriais. Extração a úmido ou controle de sedimentos." },
+            { n: "Companhia Brasileira de Lítio (CBL)", s: "Mineração", loc: "Belo Horizonte, MG", r: "SE", d: "Boom do Lítio no Vale do Jequitinhonha, sede em BH. Água no beneficiamento." },
+            { n: "Sigma Lithium", s: "Mineração", loc: "Belo Horizonte, MG", r: "SE", d: "Lítio verde. Prometem reuso total da água, exigem sistemas e estudos perfeitos." },
+            { n: "Atlas Lithium", s: "Mineração", loc: "Belo Horizonte, MG", r: "SE", d: "Projetos de lítio em desenvolvimento acelerado no estado." },
+            { n: "Latin Resources", s: "Mineração", loc: "Belo Horizonte, MG", r: "SE", d: "Pesquisa mineral avançada, testes hidrológicos são o próximo passo." },
+            { n: "ArcelorMittal Monlevade", s: "Mineração", loc: "João Monlevade, MG", r: "SE", d: "Mega usina do Vale do Aço. Gestão hídrica de bacias do Rio Doce." },
+            { n: "Gerdau Barão de Cocais", s: "Mineração", loc: "Barão de Cocais, MG", r: "SE", d: "Fábrica centenária sob rigoroso escrutínio hídrico e de barragens." },
+            { n: "Nexa Três Marias", s: "Mineração", loc: "Três Marias, MG", r: "SE", d: "Zinco e controle rígido no Rio São Francisco." },
+            { n: "Ferrous Resources", s: "Mineração", loc: "Brumadinho, MG", r: "SE", d: "Operações sensíveis no sinclinal da Moeda. Alta demanda por hidrogeologia." },
+            { n: "Mineração Morro do Ipê", s: "Mineração", loc: "Brumadinho, MG", r: "SE", d: "Assumiu ativos MMX. Foco na segurança de barragens e drenagem de minas." },
+            { n: "Vallourec Mineração", s: "Mineração", loc: "Nova Lima, MG", r: "SE", d: "Mina Pau Branco (RMBH). Controle severo de águas pluviais e pilhas de rejeito." },
+            { n: "Cimentos Liz", s: "Mineração", loc: "Vespasiano, MG", r: "SE", d: "Cimenteira no vetor norte de BH. Conflitos hídricos regionais exigem bons laudos." },
+            { n: "InterCement Pedro Leopoldo", s: "Mineração", loc: "Pedro Leopoldo, MG", r: "SE", d: "Extração de calcário perto de grutas (AAPA), hidrogeologia vital." },
+            { n: "Holcim Brasil (Lafarge)", s: "Mineração", loc: "Belo Horizonte, MG", r: "SE", d: "Sede de grandes operações cimenteiras em MG." },
+            { n: "Ocyan Mineração", s: "Mineração", loc: "Nova Lima, MG", r: "SE", d: "Diversificando de óleo/gás para mineração, com alta governança hídrica." },
+            { n: "Gerdau Açominas", s: "Mineração", loc: "Ouro Branco, MG", r: "SE", d: "Consumo de água colossal. Efluentes, bacias de decantação, captação profunda." },
+
+            // Construtoras de Alto Padrão, Infra e Logística (Drenagem Subterrânea/Lençol Freático)
+            { n: "Construtora Caparaó", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Prédios comerciais/luxo. Subsolos em BH frequentemente esbarram no lençol freático." },
+            { n: "EPO Engenharia", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Forte no Vila da Serra/Nova Lima. Rebaixamento e drenagem complexa." },
+            { n: "Masb Desenvolvedora", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Empreendimentos maciços, exigindo estudos de drenagem pluvial profundos." },
+            { n: "Construtora Lider", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Histórico de edifícios luxuosos com garagens de múltiplos subsolos." },
+            { n: "PHV Engenharia", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Obras corporativas de altíssimo padrão na Savassi/Lourdes." },
+            { n: "Construtora Agmar", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Prédios residenciais top tier. Outorgas de poços para áreas comuns." },
+            { n: "Sudoeste Engenharia", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Obras residenciais e gestão hídrica em canteiros de obra." },
+            { n: "Construtora Somattos", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Prédios no centro-sul. Impactos em galerias pluviais da PBH." },
+            { n: "Emccamp Residencial", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "MCMV gigante. Associa-se a aprovações de ETEs e grandes vazões de água." },
+            { n: "Construtora Terrazas", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Incorporação moderna, forte demanda por poços artesianos para o condomínio." },
+            { n: "Construtora Castor", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Obras tradicionais de luxo, enfrentando perfis freáticos desafiadores em BH." },
+            { n: "Construtora Canopus", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Atuação nacional com sede em BH. Estudos hidrológicos para aprovação de loteamentos." },
+            { n: "Concreto Construtora", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Condomínios horizontais (Alphaville etc) exigem lagos de contenção e outorgas." },
+            { n: "MIP Engenharia", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Montagem industrial e obras pesadas, canteiros precisam de licença ambiental de água." },
+            { n: "Reta Engenharia", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Gerenciamento de grandes projetos de infra e mineração." },
+            { n: "Construtora Diniz Camargos", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Empreendimentos na RMBH sujeitos a inundações, exigem cálculo de macrodrenagem." },
+            { n: "BRZ Empreendimentos", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Construtora forte no interior de MG e SP, loteamentos dependem de água." },
+            { n: "Novus Engenharia", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Infraestrutura civil e comercial." },
+            { n: "Grupo Asamar", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Holding de infraestrutura e materiais de construção." },
+            { n: "Construtora Apia", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Obras viárias. Pontes e bueiros exigem estudos de bacia hidrográfica." },
+            { n: "Cowan Construtora", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Grandes obras de infraestrutura, incluindo barragens e canais." },
+            { n: "Egesa Engenharia", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Pavimentação e rodovias, hidrologia para dimensionar drenagem viária." },
+            { n: "Vilasa Construtora", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Rodovias e terraplenagem em MG." },
+            { n: "Tora Transportes (CD)", s: "Infraestrutura", loc: "Contagem, MG", r: "SE", d: "Megacentros logísticos geram muita área impermeável e exigem bacias de detenção." },
+            { n: "Supermercados BH (CD)", s: "Infraestrutura", loc: "Contagem, MG", r: "SE", d: "Centro de distribuição enorme, precisa de gestão pluvial e poço profundo." },
+
+            // Alimentos, Bebidas e Laticínios (Alta Dependência de Poços/Efluentes)
+            { n: "Laticínios Porto Alegre", s: "Alimentos", loc: "Ponte Nova / BH", r: "SE", d: "Laticínios demandam muita água no processo e têm efluentes de alta carga orgânica." },
+            { n: "Embaré (Camponesa)", s: "Alimentos", loc: "Lagoa da Prata / BH", r: "SE", d: "Gigante do leite. Operação hídrica crítica no interior de Minas." },
+            { n: "Laticínios Jussara", s: "Alimentos", loc: "Belo Horizonte, MG", r: "SE", d: "Sede e distribuição, forte consumo hídrico nas fábricas parceiras." },
+            { n: "Trevo Alimentos", s: "Alimentos", loc: "Contagem, MG", r: "SE", d: "Derivados lácteos. Estações de tratamento de efluentes (ETE) vitais." },
+            { n: "Apreciare", s: "Alimentos", loc: "Belo Horizonte, MG", r: "SE", d: "Iogurtes e laticínios premium." },
+            { n: "Danone Brasil", s: "Alimentos", loc: "Poços de Caldas, MG", r: "SE", d: "A qualidade da água subterrânea é vital para os produtos e marca corporativa." },
+            { n: "Cervejaria Wäls", s: "Alimentos", loc: "Belo Horizonte, MG", r: "SE", d: "Ambev. Cerveja exige água de excelência (Aquíferos regionais)." },
+            { n: "Cervejaria Krug Bier", s: "Alimentos", loc: "Nova Lima, MG", r: "SE", d: "Maior artesanal de MG. Dependem de outorgas ativas e poços limpos." },
+            { n: "Cervejaria Albanos", s: "Alimentos", loc: "Belo Horizonte, MG", r: "SE", d: "Produção artesanal na zona metropolitana." },
+            { n: "Cervejaria Verace", s: "Alimentos", loc: "Nova Lima, MG", r: "SE", d: "Polo cervejeiro do Jardim Canadá, área com desafios hídricos e de esgoto." },
+            { n: "Cervejaria Capa Preta", s: "Alimentos", loc: "Nova Lima, MG", r: "SE", d: "Outra gigante do Jardim Canadá, consumo de água constante." },
+            { n: "Verde Campo (Coca-Cola)", s: "Alimentos", loc: "Lavras / BH", r: "SE", d: "Laticínios sem lactose. Padrões globais de uso e reuso de água." },
+            { n: "Frigorífico Saudali", s: "Alimentos", loc: "Ponte Nova, MG", r: "SE", d: "Suínos. O abate consome litros e litros por animal. Requer grandes ETEs." },
+            { n: "Plena Alimentos", s: "Alimentos", loc: "Contagem, MG", r: "SE", d: "Um dos maiores frigoríficos de bovinos de MG. Altíssima demanda hídrica." },
+            { n: "Frigorífico Alvorada", s: "Alimentos", loc: "Igarapé, MG", r: "SE", d: "Localizado em área de preservação metropolitana, licenciamento severo." },
+            { n: "Avivar Alimentos", s: "Alimentos", loc: "São Sebastião do Oeste, MG", r: "SE", d: "Aves. Processamento industrial exige outorgas seguras e água potável de poço." },
+            { n: "Forno de Minas", s: "Alimentos", loc: "Contagem, MG", r: "SE", d: "Pão de queijo. Uso industrial de água para massas, caldeiras e limpeza." },
+            { n: "Arcor Brasil", s: "Alimentos", loc: "Contagem, MG", r: "SE", d: "Fábrica de biscoitos Aymoré. Limpeza industrial (CIP) gasta água pesadamente." },
+            { n: "Café Três Corações", s: "Alimentos", loc: "Santa Luzia, MG", r: "SE", d: "Torrefação e moagem. Controle de efluentes da lavagem e vapor." },
+            { n: "Café Barão", s: "Alimentos", loc: "Belo Horizonte, MG", r: "SE", d: "Indústria tradicional na RMBH." },
+            { n: "Produtos Viçosa", s: "Alimentos", loc: "Viçosa, MG", r: "SE", d: "Doce de leite e laticínios da UFV." },
+            { n: "Sucos Tial", s: "Alimentos", loc: "Visconde do Rio Branco, MG", r: "SE", d: "Bebidas. A água é 90% do produto, captação profunda essencial." },
+            { n: "Mate Couro", s: "Alimentos", loc: "Belo Horizonte, MG", r: "SE", d: "Refrigerante ícone mineiro. Usa água da bacia da Pampulha/Onça indiretamente." },
+            { n: "Kero Coco (Pepsico)", s: "Alimentos", loc: "Sete Lagoas, MG", r: "SE", d: "Engarrafadora em área cárstica de Sete Lagoas (risco de dolinas, precisa hidrogeologia)." },
+            { n: "Ambev", s: "Alimentos", loc: "Sete Lagoas, MG", r: "SE", d: "Mega cervejaria. Monitora a bacia cárstica incansavelmente." },
+
+            // Indústria Automotiva, Química, Têxtil e Farmacêutica na RMBH
+            { n: "Cenibra", s: "Química", loc: "Belo Oriente / BH", r: "SE", d: "Celulose e Papel. A indústria que mais consome água (Rio Doce) no estado." },
+            { n: "Cedro e Cachoeira", s: "Têxtil", loc: "Belo Horizonte, MG", r: "SE", d: "Fiação têxtil. Lavanderias e tinturarias são críticas para rios locais." },
+            { n: "Santanense", s: "Têxtil", loc: "Belo Horizonte, MG", r: "SE", d: "Indústria de tecidos operando na RMBH e interior. Efluentes complexos." },
+            { n: "Coteminas", s: "Têxtil", loc: "Belo Horizonte, MG", r: "SE", d: "Sede administrativa. Fábricas de Montes Claros (semiárido) dependem vitalmente de poços." },
+            { n: "Maxam Indústria", s: "Química", loc: "Belo Horizonte, MG", r: "SE", d: "Explosivos para mineração. Exige monitoramento químico de águas subterrâneas." },
+            { n: "Stellantis (Fiat)", s: "Química", loc: "Betim, MG", r: "SE", d: "Pintura automotiva (KTL) exige água pura; sistema de reuso e captação na RMBH é gigante." },
+            { n: "Iveco Caminhões", s: "Infraestrutura", loc: "Sete Lagoas, MG", r: "SE", d: "Montadora. Captação de água na área cárstica." },
+            { n: "GE Transportation", s: "Infraestrutura", loc: "Contagem, MG", r: "SE", d: "Locomotivas. Processos de lavagem pesada de peças." },
+            { n: "Toshiba Infraestrutura", s: "Infraestrutura", loc: "Contagem, MG", r: "SE", d: "Equipamentos de alta tensão." },
+            { n: "WEG Transformadores", s: "Infraestrutura", loc: "Betim, MG", r: "SE", d: "Fábrica de grande porte com galpões e necessidade de macrodrenagem." },
+            { n: "Magotteaux", s: "Mineração", loc: "Belo Horizonte, MG", r: "SE", d: "Peças para moinhos de mineração. Operações metalúrgicas associadas." },
+            { n: "Foseco", s: "Química", loc: "Betim, MG", r: "SE", d: "Produtos químicos para fundição. Risco de contaminação aquífera." },
+            { n: "Esab", s: "Infraestrutura", loc: "Contagem, MG", r: "SE", d: "Eletrodos e soldas. Indústria pesada na cidade industrial de Contagem." },
+            { n: "CNH Industrial", s: "Agronegócio", loc: "Sete Lagoas, MG", r: "SE", d: "Tratores e colheitadeiras." },
+            { n: "Hypofarma", s: "Química", loc: "Ribeirão das Neves, MG", r: "SE", d: "Laboratório. Produção de soro demanda captação e desmineralização rigorosa." },
+            { n: "Laboratório Globo", s: "Química", loc: "São José da Lapa, MG", r: "SE", d: "Farma. Água PW e WFI (para injeção) começa com boas outorgas de poços." },
+            { n: "Grupo Fleury (Pardini)", s: "Química", loc: "Vespasiano, MG", r: "SE", d: "Núcleo Técnico Operacional (NTO). Sangue e efluentes laboratoriais complexos." },
+            { n: "Drogaria Araujo (CD)", s: "Infraestrutura", loc: "Contagem, MG", r: "SE", d: "Galpões logísticos colossais geram runoff de chuva enorme, precisa bacia de contenção." },
+            { n: "Unidas Logística", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Pátios de preparação de veículos. Caixas separadoras de água e óleo essenciais." },
+            { n: "Vivo (Data Center)", s: "Infraestrutura", loc: "Belo Horizonte, MG", r: "SE", d: "Data Centers usam chillers e torres de resfriamento que evaporam toneladas de água." },
+            { n: "Baterias Moura (CD)", s: "Infraestrutura", loc: "Contagem, MG", r: "SE", d: "Centro de armazenamento, baterias contêm chumbo/ácido (risco aquífero)." },
+            { n: "PPG Tintas", s: "Química", loc: "Contagem, MG", r: "SE", d: "Fábrica de tintas, efluentes e risco de contaminação de lençol freático." },
+            { n: "AkzoNobel", s: "Química", loc: "Contagem, MG", r: "SE", d: "Revestimentos, demanda rígidos laudos de passivo ambiental subterrâneo." },
+            { n: "Belgo Bekaert", s: "Mineração", loc: "Contagem, MG", r: "SE", d: "Arames de aço. Trefilação usa água como fluido refrigerante." },
+            { n: "Vallourec Tubos", s: "Mineração", loc: "Belo Horizonte, MG", r: "SE", d: "A usina do Barreiro é uma cidade siderúrgica inteira dependendo da hidrologia local." }
         ];
 
         const sectorColors = {
@@ -339,7 +471,7 @@
                 grid.innerHTML += cardHTML;
             });
             
-            counterBadge.innerText = `Exibindo: ${data.length}/150`;
+            counterBadge.innerText = `Exibindo: ${data.length}/270`;
         }
 
         function filterData() {
@@ -390,7 +522,7 @@
             const encodedUri = encodeURI(csvContent);
             const link = document.createElement("a");
             link.setAttribute("href", encodedUri);
-            link.setAttribute("download", "Prospeccao_Hidrogest_150.csv");
+            link.setAttribute("download", "Prospeccao_Hidrogest_270.csv");
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
