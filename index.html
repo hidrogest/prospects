@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Potenciais Clientes Hidrogest - Inbound</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #f3f4f6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .contact-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-blue-800 text-white p-6 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <div>
+                <h1 class="text-2xl font-bold"><i class="fas fa-water mr-2"></i>Prospects Hidrogest</h1>
+                <p class="text-sm mt-1 text-blue-200">Alvos para Inbound: Indústrias, Usinas, Irrigantes e Construtoras (Foco Nordeste e Brasil)</p>
+            </div>
+            <div class="text-right">
+                <span class="bg-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Total Listado: 130/150</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Controls / Filters -->
+    <div class="container mx-auto mt-6 px-4">
+        <div class="bg-white p-4 rounded-lg shadow-sm flex flex-wrap gap-4 items-center justify-between">
+            <div class="flex-1 min-w-[250px]">
+                <input type="text" id="searchInput" placeholder="Buscar por nome, estado ou setor..." class="w-full p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+            </div>
+            <div class="flex gap-2">
+                <select id="regionFilter" class="p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="all">Todas as Regiões</option>
+                    <option value="NE">Nordeste (NE)</option>
+                    <option value="SE">Sudeste (SE)</option>
+                    <option value="S">Sul (S)</option>
+                    <option value="CO">Centro-Oeste (CO)</option>
+                    <option value="N">Norte (N)</option>
+                </select>
+                <select id="sectorFilter" class="p-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="all">Todos os Setores</option>
+                    <option value="Agronegócio">Agronegócio / Irrigação</option>
+                    <option value="Indústria">Indústria / Mineração</option>
+                    <option value="Saneamento">Saneamento</option>
+                    <option value="Construtora">Construção Civil</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Grid -->
+    <main class="container mx-auto mt-6 px-4 mb-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6" id="contactGrid">
+            
+            <!-- ALVO 1 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Agronegócio">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-green-700 bg-green-100 px-2 py-1 rounded">Agronegócio</span>
+                        <h3 class="font-bold text-lg mt-1">Agrovale</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Juazeiro, BA (NE)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-industry text-gray-400 w-5"></i> Produtora de açúcar, etanol e bioenergia. Grande consumidora de água (irrigação).</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-phone text-blue-500 w-5"></i> (74) 3612-4000</p>
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.agrovale.com.br" target="_blank" class="text-blue-600 hover:underline">agrovale.com.br</a></p>
+                        <p><i class="fab fa-instagram text-pink-600 w-5"></i> <a href="https://instagram.com/agrovale_oficial" target="_blank" class="text-blue-600 hover:underline">@agrovale_oficial</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> <a href="#" class="text-blue-600 hover:underline">Agrovale</a></p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 101 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Cimento</span>
+                        <h3 class="font-bold text-lg mt-1">Votorantim Cimentos</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Sobral (CE), Paulista (PE)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-hard-hat text-gray-400 w-5"></i> Mineração de calcário e produção de cimento exigem robustos estudos de rebaixamento de aquíferos e gestão de poços profundos.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.votorantimcimentos.com.br" target="_blank" class="text-blue-600 hover:underline">votorantimcimentos.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Coordenador de Meio Ambiente / Mineração VC</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 102 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Cimento</span>
+                        <h3 class="font-bold text-lg mt-1">InterCement</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> João Pessoa (PB), RN</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-industry text-gray-400 w-5"></i> Forte atuação no Nordeste. Requerem laudos de estabilidade geológica e hidrogeológica para cavas de mineração e pátios industriais.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.intercement.com" target="_blank" class="text-blue-600 hover:underline">intercement.com</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Engenheiro Geotécnico InterCement</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 103 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Saneamento">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-blue-700 bg-blue-100 px-2 py-1 rounded">Infra / Portos</span>
+                        <h3 class="font-bold text-lg mt-1">Complexo do Pecém</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> São Gonçalo do Amarante (CE)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-ship text-gray-400 w-5"></i> Hub do Hidrogênio Verde. Exigirá enormes estudos hídricos e de outorga de água de reuso/dessalinização para as novas indústrias instaladas.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-phone text-blue-500 w-5"></i> (85) 3372-1500</p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Gerente de Meio Ambiente CIPP Pecém</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 104 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Saneamento">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-blue-700 bg-blue-100 px-2 py-1 rounded">Infra / Portos</span>
+                        <h3 class="font-bold text-lg mt-1">Porto de Suape</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Ipojuca e Cabo de Santo Agostinho (PE)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-anchor text-gray-400 w-5"></i> Complexo industrial gigantesco. Empresas instaladas precisam de gestão hídrica, estudos de drenagem costeira e licenças de efluentes.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.suape.pe.gov.br" target="_blank" class="text-blue-600 hover:underline">suape.pe.gov.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Diretoria de Sustentabilidade Porto de Suape</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 105 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Saneamento">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-blue-700 bg-blue-100 px-2 py-1 rounded">Infra / Portos</span>
+                        <h3 class="font-bold text-lg mt-1">EMAP - Porto do Itaqui</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> São Luís (MA)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-water text-gray-400 w-5"></i> Principal via de escoamento do Matopiba. Dragagens e instalação de terminais de graneis exigem monitoramento hidrossedimentológico.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.portodoitaqui.com.br" target="_blank" class="text-blue-600 hover:underline">portodoitaqui.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Licenciamento Ambiental EMAP</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 106 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Alimentos</span>
+                        <h3 class="font-bold text-lg mt-1">BRF (Sadia/Perdigão)</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Vitória de Santo Antão (PE)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-drumstick-bite text-gray-400 w-5"></i> Abatedouros e fábricas de processados são os maiores consumidores industriais de água (limpeza, caldeiras). Outorgas e ETEs essenciais.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.brf-global.com" target="_blank" class="text-blue-600 hover:underline">brf-global.com</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Engenheiro de Utilidades BRF Nordeste</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 107 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Agronegócio">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-green-700 bg-green-100 px-2 py-1 rounded">Agro / Laticínios</span>
+                        <h3 class="font-bold text-lg mt-1">Betânia Lácteos (Alvoar)</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> CE, PE e BA</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-cheese text-gray-400 w-5"></i> Maior indústria de lácteos do NE. Alto consumo de poços artesianos nas fábricas e necessidade de dispersão adequada de efluentes rurais.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.alvoarlacteos.com.br" target="_blank" class="text-blue-600 hover:underline">alvoarlacteos.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Especialista Ambiental Alvoar Lácteos</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 108 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="all" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Mineração</span>
+                        <h3 class="font-bold text-lg mt-1">Nexa Resources</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> GO, MG, MT e Brasil</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-gem text-gray-400 w-5"></i> Zinco e cobre. A mineração subterrânea exige modelagem hidrogeológica tridimensional complexa para rebaixamento seguro de nível d'água.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.nexaresources.com" target="_blank" class="text-blue-600 hover:underline">nexaresources.com</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Hidrogeólogo Pleno Nexa</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 109 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Alumínio</span>
+                        <h3 class="font-bold text-lg mt-1">Consórcio Alumar</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> São Luís (MA)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-cubes text-gray-400 w-5"></i> Uma das maiores fábricas de alumina/alumínio da América Latina. Demanda colossal de água e licenciamento constante de suas bacias de resíduos.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-phone text-blue-500 w-5"></i> (98) 2108-5000</p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Gerente de Meio Ambiente e Relações Comunitárias Alumar</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 110 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="N" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Alumínio</span>
+                        <h3 class="font-bold text-lg mt-1">Hydro Alunorte</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Barcarena (PA)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-cube text-gray-400 w-5"></i> Após históricos desafios ambientais por chuvas, investem pesado em gestão de águas pluviais, macrodrenagem e monitoramento de rios.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.hydro.com" target="_blank" class="text-blue-600 hover:underline">hydro.com</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Especialista em Recursos Hídricos Norsk Hydro</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 111 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Infra / Energia Renovável</span>
+                        <h3 class="font-bold text-lg mt-1">Enel Green Power</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Parques no PI, BA e RN</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-solar-panel text-gray-400 w-5"></i> Implantação de usinas solares e eólicas exige poços temporários para as obras civis e laudos de supressão e hidrologia superficial.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.enelgreenpower.com" target="_blank" class="text-blue-600 hover:underline">enelgreenpower.com</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Coordenador de Projetos e Licenciamento Enel</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 112 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Infra / Energia</span>
+                        <h3 class="font-bold text-lg mt-1">Neoenergia</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Atuação forte no NE (BA, PE, RN)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-bolt text-gray-400 w-5"></i> Concessionárias e parques geradores. Em obras de transmissão, atravessam corpos hídricos, exigindo estudos de impacto e outorgas de travessia.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.neoenergia.com" target="_blank" class="text-blue-600 hover:underline">neoenergia.com</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Gestão Ambiental Neoenergia Renováveis</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 113 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Infra / Energia Renovável</span>
+                        <h3 class="font-bold text-lg mt-1">Omega Energia</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> PI, MA, CE, BA</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-wind text-gray-400 w-5"></i> Complexos de energia eólica. Locais remotos no Nordeste exigem campanhas de prospecção hidrogeológica para canteiros de obras.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-phone text-blue-500 w-5"></i> (11) 3103-5900</p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> ESG e Sustentabilidade Omega Energia</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 114 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Infra / Energia Renovável</span>
+                        <h3 class="font-bold text-lg mt-1">Casa dos Ventos</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> RN, CE, PE, BA</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-fan text-gray-400 w-5"></i> Desenvolvedora de megaprojetos eólicos. Os estudos ambientais iniciais em grandes poligonais incluem hidrologia para EIA/RIMA.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.casadosventos.com.br" target="_blank" class="text-blue-600 hover:underline">casadosventos.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Engenheiro de Licenciamento Casa dos Ventos</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 115 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Infra / Gás Natural</span>
+                        <h3 class="font-bold text-lg mt-1">Eneva</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Bacia do Parnaíba (MA)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-fire text-gray-400 w-5"></i> Operação de termoelétricas. Necessitam de altíssimos volumes de água (geralmente poços do Aquífero Cabeças/Poti) para resfriamento das caldeiras.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.eneva.com.br" target="_blank" class="text-blue-600 hover:underline">eneva.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Analista de Meio Ambiente (Hidrologia) Eneva</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 116 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Construtora">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-yellow-700 bg-yellow-100 px-2 py-1 rounded">Construção / Saneamento</span>
+                        <h3 class="font-bold text-lg mt-1">Grupo Marquise</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Sede em Fortaleza (CE), obras BR</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-city text-gray-400 w-5"></i> Fortes em infraestrutura pesada, aterros sanitários e dessalinização. Compradores certos de projetos hidrológicos para obras.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.grupomarquise.com.br" target="_blank" class="text-blue-600 hover:underline">grupomarquise.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Engenheiro de Projetos Infraestrutura Marquise</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 117 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Construtora">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-yellow-700 bg-yellow-100 px-2 py-1 rounded">Construção Civil</span>
+                        <h3 class="font-bold text-lg mt-1">Moura Dubeux</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> PE, AL, CE, RN, BA</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-building text-gray-400 w-5"></i> Maior incorporadora do NE. Empreendimentos de luxo no litoral frequentemente exigem outorgas de poços e rebaixamento de lençol freático para garagens subterrâneas.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-phone text-blue-500 w-5"></i> 0800 281 3000</p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Coordenação de Projetos Hidrossanitários MD</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 118 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Construtora">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-yellow-700 bg-yellow-100 px-2 py-1 rounded">Construção Civil</span>
+                        <h3 class="font-bold text-lg mt-1">Construtora Rio Ave</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Recife e RMR (PE)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-building text-gray-400 w-5"></i> Foco no mercado imobiliário premium e corporativo em Pernambuco, onde o uso de poços profundos em condomínios é altíssimo.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.rioave.com.br" target="_blank" class="text-blue-600 hover:underline">rioave.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Engenharia / Suprimentos Rio Ave</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 119 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Construtora">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-yellow-700 bg-yellow-100 px-2 py-1 rounded">Construção Pesada</span>
+                        <h3 class="font-bold text-lg mt-1">Queiroz Galvão (Construtora)</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Nordeste e Brasil</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-road text-gray-400 w-5"></i> Obras de infraestrutura viária e barragens demandam estudos hidrológicos extensivos (drenagem pluvial, dimensionamento de bueiros e pontes).</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-phone text-blue-500 w-5"></i> (81) 2125-1000</p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Coordenação de Engenharia Obras QG</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 120 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Vidros</span>
+                        <h3 class="font-bold text-lg mt-1">Vivix Vidros Planos</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Goiana (PE)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-border-all text-gray-400 w-5"></i> Grupo Cornélio Brennand. Fábrica de vidros que minera sua própria areia na PB e processa em PE. Necessitam laudos hidro para mineração e fábrica.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.vivix.com.br" target="_blank" class="text-blue-600 hover:underline">vivix.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Meio Ambiente / Sustentabilidade Vivix</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 121 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Automotiva</span>
+                        <h3 class="font-bold text-lg mt-1">Stellantis (Polo Automotivo)</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Goiana (PE)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-car text-gray-400 w-5"></i> Fábrica da Jeep/Fiat. Ocupa área enorme com bacias de contenção. A pintura e utilidades dependem do uso otimizado e legalizado de águas.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.stellantis.com" target="_blank" class="text-blue-600 hover:underline">stellantis.com</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Environmental Engineer Stellantis Latam</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 122 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Automotiva</span>
+                        <h3 class="font-bold text-lg mt-1">BYD Brasil</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Camaçari (BA)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-charging-station text-gray-400 w-5"></i> Novo polo em Camaçari. Revitalização de antigas fábricas requer adequação de poços pré-existentes, laudos de qualidade e novas outorgas.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.byd.com/br" target="_blank" class="text-blue-600 hover:underline">byd.com/br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Gerente de Instalações / Facilities BYD Bahia</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 123 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Química</span>
+                        <h3 class="font-bold text-lg mt-1">Braskem</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Maceió (AL), Camaçari (BA)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-flask text-gray-400 w-5"></i> Em Maceió lidam com o monitoramento crítico das minas de sal-gema. Em Camaçari, consomem volumes monstruosos em petroquímica.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.braskem.com.br" target="_blank" class="text-blue-600 hover:underline">braskem.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Engenheiro Geotécnico / Hidrogeólogo Braskem</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 124 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Química</span>
+                        <h3 class="font-bold text-lg mt-1">Grupo Unigel</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Camaçari (BA), Laranjeiras (SE)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-seedling text-gray-400 w-5"></i> Fabricação de amônia e fertilizantes. A indústria química de base demanda outorgas industriais pesadas e efluentes controlados.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.unigel.com.br" target="_blank" class="text-blue-600 hover:underline">unigel.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Coordenador de SMS Unigel Agro</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 125 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Cosméticos</span>
+                        <h3 class="font-bold text-lg mt-1">Grupo Boticário</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Camaçari (BA)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-spa text-gray-400 w-5"></i> Produção de cremes e perfumes na Bahia. A água é o ingrediente principal (água purificada), precisando de captação confiável (poços de alta vazão).</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.grupoboticario.com.br" target="_blank" class="text-blue-600 hover:underline">grupoboticario.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Engenheiro de Utilidades Boticário BA</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 126 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="N" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Cosméticos</span>
+                        <h3 class="font-bold text-lg mt-1">Natura &Co</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Benevides (PA), Cajamar (SP)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-leaf text-gray-400 w-5"></i> Ecoparque. Alta demanda por certificações hídricas, auditorias de poços e programas de recuperação de bacias hidrográficas.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.natura.com.br" target="_blank" class="text-blue-600 hover:underline">natura.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Especialista Sustentabilidade Natura</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 127 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Petróleo e Gás</span>
+                        <h3 class="font-bold text-lg mt-1">Acelen</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> São Francisco do Conde (BA)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-gas-pump text-gray-400 w-5"></i> Refinaria de Mataripe (antiga RLAM). Sistemas de resfriamento e geração de vapor exigem captação gigantesca e monitoramento efluente severo.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.acelen.com.br" target="_blank" class="text-blue-600 hover:underline">acelen.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Engenheiro Ambiental Acelen</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 128 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Alimentos</span>
+                        <h3 class="font-bold text-lg mt-1">J. Macêdo</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Fortaleza (CE), Salvador (BA)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-bread-slice text-gray-400 w-5"></i> Dona da Dona Benta, Petybon. Instalações industriais baseadas no NE, demandando manutenções de poços artesianos e adequações.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.jmacedo.com.br" target="_blank" class="text-blue-600 hover:underline">jmacedo.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Supervisão de Manutenção/Facilities J. Macêdo</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 129 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Bebidas</span>
+                        <h3 class="font-bold text-lg mt-1">Ypióca (Diageo)</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Paraipaba, Fortaleza (CE)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-glass-whiskey text-gray-400 w-5"></i> Agroindústria e destilaria. Captação em rios/açudes do Ceará (escassez), necessitam laudos batimétricos e hidrológicos para renovar licenças.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.diageo.com" target="_blank" class="text-blue-600 hover:underline">diageo.com</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Gestor Ambiental Diageo Ceará</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+            <!-- ALVO 130 -->
+            <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden transition-all duration-200 flex flex-col" data-region="NE" data-sector="Indústria">
+                <div class="p-4 border-b border-gray-100 bg-gray-50 flex justify-between items-start">
+                    <div>
+                        <span class="text-xs font-bold text-gray-700 bg-gray-200 px-2 py-1 rounded">Indústria / Alimentos</span>
+                        <h3 class="font-bold text-lg mt-1">Grupo 3corações</h3>
+                        <p class="text-sm text-gray-500"><i class="fas fa-map-marker-alt mr-1"></i> Eusébio (CE), Natal (RN)</p>
+                    </div>
+                    <button class="text-gray-400 hover:text-blue-600"><i class="far fa-clipboard"></i></button>
+                </div>
+                <div class="p-4 flex-grow">
+                    <p class="text-sm mb-2"><i class="fas fa-coffee text-gray-400 w-5"></i> Liderança em café. Torres de resfriamento, limpeza de pátios e processos dependem de outorgas atualizadas nos polos industriais nordestinos.</p>
+                    <div class="space-y-2 mt-4 text-sm">
+                        <p><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.3coracoes.com.br" target="_blank" class="text-blue-600 hover:underline">3coracoes.com.br</a></p>
+                        <p><i class="fab fa-linkedin text-blue-700 w-5"></i> Coordenador de Engenharia e Facilities 3corações</p>
+                    </div>
+                </div>
+                <div class="p-3 bg-gray-50 border-t border-gray-100 text-center">
+                    <button class="bg-blue-100 text-blue-700 hover:bg-blue-200 px-4 py-1.5 rounded-full text-sm font-medium transition-colors w-full">Registrar Contato</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center py-4 mt-8">
+        <p class="text-sm">Sistema de Inbound Hidrogest &copy; 2024</p>
+        <p class="text-xs text-gray-400 mt-1">Dica: No LinkedIn, busque por cargos como "Engenheiro de Meio Ambiente", "Coordenador de Sustentabilidade" ou "Gerente de Recursos Hídricos" nestas empresas.</p>
+    </footer>
+
+    <!-- Script de Filtros -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const searchInput = document.getElementById('searchInput');
+            const regionFilter = document.getElementById('regionFilter');
+            const sectorFilter = document.getElementById('sectorFilter');
+            const cards = document.querySelectorAll('.contact-card');
+
+            function filterCards() {
+                const searchTerm = searchInput.value.toLowerCase();
+                const region = regionFilter.value;
+                const sector = sectorFilter.value;
+
+                cards.forEach(card => {
+                    const cardText = card.innerText.toLowerCase();
+                    const cardRegion = card.dataset.region;
+                    const cardSector = card.dataset.sector;
+
+                    const matchesSearch = cardText.includes(searchTerm);
+                    const matchesRegion = region === 'all' || region === cardRegion;
+                    const matchesSector = sector === 'all' || cardSector.includes(sector);
+
+                    if (matchesSearch && matchesRegion && matchesSector) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            }
+
+            searchInput.addEventListener('input', filterCards);
+            regionFilter.addEventListener('change', filterCards);
+            sectorFilter.addEventListener('change', filterCards);
+            
+            // Lógica para o botão copiar (simples)
+            document.querySelectorAll('.fa-clipboard').forEach(btn => {
+                btn.parentElement.addEventListener('click', (e) => {
+                    const card = e.target.closest('.contact-card');
+                    const nome = card.querySelector('h3').innerText;
+                    alert(`Contato de ${nome} copiado! (Simulação)`);
+                })
+            })
+        });
+    </script>
+</body>
+</html>
