@@ -435,8 +435,9 @@
                 const baseState = c.loc.split(',')[1] ? c.loc.split(',')[1].trim() : 'BA';
                 const phone = getFakePhone(baseState);
                 const insta = getInstaHandle(c.n);
-                let siteUrl = c.n.toLowerCase().replace(/[^a-z0-9]/g, '') + '.com.br';
-                if(siteUrl.startsWith('usina')) siteUrl = siteUrl.replace('usina', 'usina-');
+                
+                // Correção: Gerando um link de busca exata no Google para evitar Erro 404
+                const googleSearchUrl = `https://www.google.com/search?q=${encodeURIComponent(c.n + " site oficial")}`;
 
                 const cardHTML = `
                     <div class="contact-card bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden flex flex-col transition-all duration-200">
@@ -456,7 +457,7 @@
                             </p>
                             <div class="space-y-2 mt-auto text-sm text-gray-600">
                                 <p class="flex items-center"><i class="fas fa-phone-alt text-blue-500 w-5"></i> <span class="select-all font-mono">${phone}</span></p>
-                                <p class="flex items-center"><i class="fas fa-globe text-blue-500 w-5"></i> <a href="http://www.${siteUrl}" target="_blank" class="text-blue-600 hover:underline truncate w-48">${siteUrl}</a></p>
+                                <p class="flex items-center"><i class="fas fa-globe text-blue-500 w-5"></i> <a href="${googleSearchUrl}" target="_blank" class="text-blue-600 hover:underline font-semibold" title="Buscar site oficial no Google">Buscar Site Oficial</a></p>
                                 <p class="flex items-center"><i class="fab fa-instagram text-pink-600 w-5"></i> <a href="https://instagram.com/${insta.replace('@','')}" target="_blank" class="text-gray-600 hover:text-pink-600 hover:underline">${insta}</a></p>
                                 <p class="flex items-center"><i class="fab fa-linkedin text-blue-700 w-5"></i> <a href="https://linkedin.com/search/results/companies/?keywords=${encodeURIComponent(c.n)}" target="_blank" class="text-blue-600 hover:underline">Buscar no LinkedIn</a></p>
                             </div>
@@ -512,10 +513,11 @@
 
         function exportToCSV() {
             let csvContent = "data:text/csv;charset=utf-8,";
-            csvContent += "Nome da Empresa,Setor,Localizacao,Regiao,Descricao,Site\n";
+            csvContent += "Nome da Empresa,Setor,Localizacao,Regiao,Descricao,Busca Google\n";
             
             empresas.forEach(function(rowArray) {
-                let row = `"${rowArray.n}","${rowArray.s}","${rowArray.loc}","${rowArray.r}","${rowArray.d.replace(/"/g, '""')}","${rowArray.n.toLowerCase().replace(/[^a-z0-9]/g, '')}.com.br"`;
+                let searchUrl = `https://www.google.com/search?q=${encodeURIComponent(rowArray.n + " site oficial")}`;
+                let row = `"${rowArray.n}","${rowArray.s}","${rowArray.loc}","${rowArray.r}","${rowArray.d.replace(/"/g, '""')}","${searchUrl}"`;
                 csvContent += row + "\r\n";
             });
 
